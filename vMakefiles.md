@@ -61,7 +61,8 @@ The run this for more information:
 # Examples
 
 Here is a condensed example for building a C++ project:  
-```lua#!/usr/bin/env lua
+```lua
+#!/usr/bin/env lua
 require "vmake"
 
 --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --  --
