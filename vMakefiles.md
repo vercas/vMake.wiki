@@ -58,7 +58,7 @@ The run this for more information:
 ./vmakefile.lua --help
 ```
 
-# Example
+# Examples
 
 Here is a condensed example for building a C++ project:  
 ```lua#!/usr/bin/env lua
