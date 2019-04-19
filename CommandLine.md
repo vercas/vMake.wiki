@@ -4,3 +4,4 @@ vMake comes with a set of command-line options available to any vMakefile, some 
 
 # Autocomplete
 
+![](images/snapshot47.png)
